@@ -1,0 +1,67 @@
+{
+  "product": "Action Shield",
+  "surfaceMode": "operate",
+  "world": "developer-console",
+  "inspiration": ["Vercel", "Linear"],
+  "surface": {
+    "primary": "app/sandbox/email/page.tsx",
+    "firstViewport": ["email module", "Shield Score", "email intent", "consequence terminal"],
+    "responsiveBehavior": "draft and terminal stack on mobile; sit side by side at extra-large widths",
+    "themes": ["light", "dark"]
+  },
+  "tokens": {
+    "light": {
+      "canvas": "#f6f8fb",
+      "surface": "#ffffff",
+      "surfaceMuted": "#f1f5f9",
+      "ink": "#142238",
+      "muted": "#5b6b80",
+      "line": "#dce4ed",
+      "action": "#315fe8",
+      "actionHover": "#244dcc",
+      "actionSoft": "#e9efff",
+      "success": "#12765a",
+      "successSoft": "#e5f5ed",
+      "warning": "#a65d0b",
+      "warningSoft": "#fff3d8",
+      "danger": "#c13b45",
+      "dangerSoft": "#fff0f0",
+      "terminal": "#101a2b",
+      "terminalLine": "#263449"
+    },
+    "dark": {
+      "canvas": "#0b1220",
+      "surface": "#121d2e",
+      "surfaceMuted": "#19263a",
+      "ink": "#e8eef7",
+      "muted": "#a4b3c7",
+      "line": "#2a3a51",
+      "action": "#7c9aff",
+      "actionHover": "#9ab0ff",
+      "actionSoft": "#1d2d55",
+      "success": "#67d2a8",
+      "successSoft": "#14382f",
+      "warning": "#f2bd64",
+      "warningSoft": "#3b2c18",
+      "danger": "#ff8990",
+      "dangerSoft": "#402329",
+      "terminal": "#080e18",
+      "terminalLine": "#263449"
+    }
+  },
+  "components": {
+    "primaryAction": {
+      "backgroundColor": "oklch(54.6% .245 262.881)",
+      "textColor": "#ffffff",
+      "rounded": "12px",
+      "padding": "10px 16px"
+    },
+    "primaryActionHover": {
+      "backgroundColor": "oklch(48.8% .243 264.376)"
+    }
+  },
+  "interaction": "preview-token-gated-mock-commit",
+  "review": ["exact-draft preview token", "original versus predicted preflight", "high risk blocked", "acknowledgement before local mock commit"],
+  "icons": "lucide-react",
+  "styling": "Tailwind CSS v4"
+}

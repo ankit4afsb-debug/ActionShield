@@ -1,0 +1,7 @@
+.impeccable-cache/
+.impeccable/questions/
+node_modules/
+.next/
+next-env.d.ts
+data/activity.json
+data/*.tmp

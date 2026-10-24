@@ -1,0 +1,110 @@
+{
+  "title": "Choose the visual world",
+  "question": "The assigned direction is Flight Release Folio. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Flight Release Folio",
+      "kicker": "THE ROLL",
+      "lineage": "civil aviation dispatch release checklists",
+      "thesis": "Treat every send as a release that must clear its checks before it can leave the ground.",
+      "palette": ["#f4f1e8", "#1e2b32", "#c58a35", "#55796f"],
+      "materials": ["warm paper", "fine rules", "numbered checklist tabs"],
+      "viewport": "The draft sits beside a release checklist; a risk finding holds the send until reviewed.",
+      "risk": "The aviation language can feel too specialized if it replaces plain email terms.",
+      "raised": [
+        {"from": "Japanese high-density web", "raise": "Keep secondary checks compact and scannable without shrinking the draft."},
+        {"from": "Star atlas", "raise": "Show which recipients and message details each finding connects to."},
+        {"from": "Saville catalog sleeve", "raise": "Give each preview a traceable check ID and visible state."},
+        {"from": "Ikeda datamatics", "raise": "Use unmistakable contrast between clear, held, and failed checks."}
+      ]
+    },
+    {
+      "id": "model-pick",
+      "label": "Chain-of-Custody Sheet",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "laboratory sample custody records",
+      "thesis": "Track the exact draft, recipients, checks, and approval as one auditable record.",
+      "palette": ["#f7f5ef", "#263331", "#658274"],
+      "materials": ["ruled paper", "stamped states", "tabular records"],
+      "viewport": "A draft is reviewed as a record with its recipient list and findings attached.",
+      "risk": "Familiar and clear, but can look like a conventional admin form."
+    },
+    {
+      "id": "challenger-manual",
+      "label": "Acetate Review Manual",
+      "verdict": "competitive",
+      "lineage": "tabbed software reference manuals",
+      "thesis": "Layer review findings over the draft like a clear leaf over a reference page.",
+      "palette": ["#f5d64c", "#20282b", "#f7f3e7"],
+      "materials": ["translucent review layers", "section tabs", "hinged states"],
+      "viewport": "The reviewer moves through numbered checks while the original email remains visible.",
+      "case": "Procedural clarity is strong, though the artifact feels less familiar than the assigned folio.",
+      "risk": "The layered metaphor can obscure simple email controls."
+    },
+    {
+      "id": "challenger-ticket-wallet",
+      "label": "Dispatch Coupon Wallet",
+      "verdict": "competitive",
+      "lineage": "jet-age airline ticket wallets",
+      "thesis": "Make the route from draft to approved send a sequence of review coupons.",
+      "palette": ["#f8f6f0", "#24354a", "#a93e35"],
+      "materials": ["coupon fields", "carbon-copy audit marks", "route lines"],
+      "viewport": "Recipient, content, and approval each occupy a clear step in the send journey.",
+      "case": "The sequential review fits well, but flight ephemera is less directly recognizable as safety review.",
+      "risk": "A novelty ticket treatment could distract from the message itself."
+    },
+    {
+      "id": "challenger-japanese-web",
+      "label": "High-Density Review Grid",
+      "verdict": "declined",
+      "lineage": "Japanese contemporary high-density web",
+      "palette": ["#ffffff", "#181818", "#c32625", "#e7e8e8"],
+      "materials": ["tight modules", "hairline rules", "utility red"],
+      "case": "It offers useful scanning density but weakens calm audience identification.",
+      "kept": "Compact secondary status signals."
+    },
+    {
+      "id": "challenger-star-atlas",
+      "label": "Consequence Map",
+      "verdict": "declined",
+      "lineage": "celestial star atlas charts",
+      "palette": ["#101a30", "#f1eee5", "#d45742"],
+      "materials": ["coordinate plot", "linked points", "annotated plate"],
+      "case": "A sky chart does not map naturally to an email review and risks lowering clarity.",
+      "kept": "Explicit links between a finding and the draft details it concerns."
+    },
+    {
+      "id": "challenger-saville",
+      "label": "Numbered Check Catalog",
+      "verdict": "declined",
+      "lineage": "factory catalog identity systems",
+      "palette": ["#111111", "#f3f1ec", "#5781a5"],
+      "materials": ["fac numbers", "coded state strips", "white line plots"],
+      "case": "Its abstract code language hides the plain-language reasons a reviewer needs.",
+      "kept": "Traceable check identifiers and persistent states."
+    },
+    {
+      "id": "challenger-ikeda",
+      "label": "Signal Scan Field",
+      "verdict": "declined",
+      "lineage": "Ryoji Ikeda data-mathematics installations",
+      "palette": ["#000000", "#ffffff"],
+      "materials": ["binary bars", "tabular numerals", "high-contrast states"],
+      "case": "The audiovisual intensity conflicts with a calm email review and adds little clarity.",
+      "kept": "A decisive visual distinction between clear, held, and failed checks."
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code", "toggle": true},
+  "canon": true,
+  "canonCard": {
+    "label": "The category standard",
+    "thesis": "A conventional email safety dashboard with a draft pane, warning list, and send button.",
+    "palette": ["#ffffff", "#17202a", "#2563eb"],
+    "materials": ["clean product grid", "standard form controls"],
+    "viewport": "A familiar two-column desktop app with preview and send actions.",
+    "risk": "Easy to recognize, with little visual identity or memorable review ritual."
+  },
+  "steer": true
+}
