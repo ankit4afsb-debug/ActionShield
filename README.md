@@ -1,4 +1,5 @@
-# Action Shield
+# Action Shield Team Pav bhaji(Cognition)
+Ankit Kumar Pandey
 
 A full-stack local prototype for rehearsing consequential agent actions before they are committed. Phase 1 is the Email Draft Shield.
 
